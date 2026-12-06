@@ -8,15 +8,15 @@
 </head>
 <body>
 <!-- MARKET-SNAPSHOT-START -->
-<!-- STAT SWAP (daily pattern): figures below were computed Nov 2, 2026
-from the live IDX json.php pulls of the two canonical per-area polygon
-searches (8001 freehold 3 active; 8003 freehold 16 active), merged = 19
-listings inside the two areas. On each daily refresh, recompute AVERAGE /
-MEDIAN / LOWEST / HIGHEST from the two per-area pulls and swap the strings
-in the stat boxes, the range-bar median marker and the panel pins. Do NOT
-compute from the combined 3-ring URL: verified Nov 2, 2026 it returns 21
-markers including two listings outside the two areas (a platform quirk).
-Do NOT seed from other portals (different listing universe). -->
+<!-- STAT SWAP (daily pattern): figures below were computed Dec 5, 2026
+from the full listing sets of the canonical polygon searches (rings rebuilt
+Dec 5, 2026 — fabric-first: City civic register + Canada Post + MLS pull
+fabric; coverage 1,538/1,538 civic points across districts 8001 + 8003)
+(Manotick Islands & Mahogany — areas 8001 + 8003 freehold, 18 listings).
+On each daily refresh, recompute AVERAGE / MEDIAN / LOWEST / HIGHEST from
+the live pull and swap the strings in the stat boxes, the range-bar median
+marker and the panel pins. Do NOT seed from other portals (different
+listing universe). -->
 <div style="background:#0a0a0d;border-top:2px solid #c9a227;padding:22px 26px;margin:0;max-width:100%;box-sizing:border-box;">
 <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;">
 <span style="color:#c9a227;font-weight:700;letter-spacing:1px;font-size:15px;">MANOTICK ISLANDS AND MAHOGANY &middot; LIVE MARKET SNAPSHOT &mdash; AREAS 8001 + 8003</span>
@@ -24,7 +24,7 @@ Do NOT seed from other portals (different listing universe). -->
 </div>
 <div style="display:flex;align-items:center;gap:22px;margin:18px 0 6px;flex-wrap:wrap;">
 <span style="font-size:64px;font-weight:800;color:#ffffff;line-height:1;">18</span>
-<span style="color:#9696a0;font-size:16px;line-height:1.5;">Active freehold listings<br>on Long Island, Nicholls Island and in Mahogany today</span>
+<span style="flex:1;min-width:0;color:#9696a0;font-size:16px;line-height:1.5;">Active freehold listings<br>in the Manotick Islands and Mahogany (8001 + 8003) today</span>
 </div>
 <div style="display:flex;gap:18px;flex-wrap:wrap;margin:14px 0 4px;border-top:1px solid #282830;padding-top:16px;">
 <div style="flex:1;min-width:120px;"><div style="color:#c9a227;font-size:12px;font-weight:700;letter-spacing:1px;">AVERAGE</div><div style="color:#fff;font-size:24px;font-weight:700;">$1,222,400</div></div>
@@ -41,7 +41,7 @@ Do NOT seed from other portals (different listing universe). -->
 <span style="position:absolute;left:44.5%;transform:translateX(-50%);color:#fff;">median 1,239,450 (18 listings)</span>
 </div>
 </div>
-<div style="color:#9696a0;font-size:12px;margin-top:10px;">Asking prices of active listings &middot; refreshed daily &middot; Source: live IDX searches of the Long Island + Nicholls Island (8001) and Mahogany (8003) polygons</div>
+<div style="color:#9696a0;font-size:12px;margin-top:10px;">Asking prices of active listings &middot; refreshed daily &middot; Source: live IDX search of the Manotick Islands and Mahogany polygons (areas 8001 + 8003)</div>
 </div>
 <!-- MARKET-SNAPSHOT-END -->
 </body>
